@@ -1,3 +1,4 @@
+import HeroSection from '@/components/hero-section'
 import { createFileRoute } from '@tanstack/react-router'
 
 
@@ -7,6 +8,8 @@ function App() {
 
 
   return (
-    <></>
+    <div>
+      <HeroSection />
+    </div>
   )
 }

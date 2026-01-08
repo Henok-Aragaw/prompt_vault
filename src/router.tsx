@@ -1,13 +1,19 @@
 import { createRouter } from '@tanstack/react-router'
-
-// Import the generated route tree
 import { routeTree } from './routeTree.gen'
 
-// Create a new router instance
+import { createQueryClient } from './hooks/query-client'
+
 export const getRouter = () => {
+  // Create the Query Client instance
+  const queryClient = createQueryClient()
+
   const router = createRouter({
     routeTree,
-    context: {},
+    
+    //Pass the queryClient to the context
+    context: {
+      queryClient, 
+    },
 
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
