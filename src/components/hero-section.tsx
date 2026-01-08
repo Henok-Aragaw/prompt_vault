@@ -100,7 +100,7 @@ export default function HeroSection() {
               className="w-full sm:w-auto rounded-full px-10 py-6 text-base font-medium shadow-lg hover:scale-105 transition-transform"
             >
               <Link to={session ? "/dashboard" : "/login"}>
-                {isPending ? "Checking session..." : "Access Vault"}
+                {isPending && "Access Vault"}
               </Link>
             </Button>
           </div>
